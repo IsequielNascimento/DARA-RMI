@@ -1,7 +1,7 @@
 import tkinter as tk
 from tkinter import messagebox
 import xmlrpc.client
-from game_window import GameWindow
+from UI.game_window import GameWindow
 
 CLR_BG     = "#0D0D1A"
 CLR_PANEL  = "#12122A"

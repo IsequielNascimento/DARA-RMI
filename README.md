@@ -29,8 +29,8 @@ A comunicação entre cliente e servidor é feita exclusivamente via chamadas de
        ┌──────▼──────┐  ┌──────▼──────┐
        │  Jogador 0  │  │  Jogador 1  │
        │  client.py  │  │  client.py  │
-       │ game_window │  │ game_window │
-       │ board_view  │  │ board_view  │
+       │ UI/game_win │  │ UI/game_win │
+       │ UI/board_vi │  │ UI/board_vi │
        └─────────────┘  └─────────────┘
 ```
 
@@ -45,8 +45,8 @@ O servidor é a única fonte de verdade. Os clientes nunca se comunicam entre si
 | `server.py` | Servidor XML-RPC, estado da partida, validação das regras |
 | `game_logic.py` | Lógica pura do jogo (sem rede, sem UI) |
 | `client.py` | Ponto de entrada do cliente, diálogo de conexão |
-| `game_window.py` | Janela principal do jogo, polling, tratamento de eventos |
-| `board_view.py` | Canvas Tkinter do tabuleiro, renderização de peças |
+| `UI/game_window.py` | Janela principal do jogo, polling, tratamento de eventos |
+| `UI/board_view.py` | Canvas Tkinter do tabuleiro, renderização de peças |
 
 ---
 

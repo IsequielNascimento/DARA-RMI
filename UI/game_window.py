@@ -4,7 +4,7 @@ import threading
 import time
 import xmlrpc.client
 import game_logic
-from board_view import BoardView
+from .board_view import BoardView
 
 CLR_BG     = "#0D0D1A"
 CLR_PANEL  = "#12122A"
